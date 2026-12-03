@@ -1,0 +1,24 @@
+operation,Op Type
+ACI,Vol churn
+SCI,Vol churn
+SN,New Activation
+SNP,Low Bal Fail - Non Retriable
+NO,No Operation
+SR,New Activation
+RD,Invol Churn
+RR,Renewal-Suspend
+YS,Active to Supend
+YR,Renewal-Active
+SP,Low Bal Fail - Retriable
+PD,Parking Invol Churn
+PN,New Activation
+YD,Invol Churn
+YG,Active to Grace
+GR,Renewal-Grace
+GCI,Vol churn
+HA,New Activation
+GD,Invol Churn
+GS,Grace to Suspend
+PCI,Parking Vol churn
+UCI,Vol churn
+YC,YC

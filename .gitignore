@@ -1,0 +1,19 @@
+# Allow-list: everything is ignored unless it is listed below, so that business data,
+# generated dashboards, e-mail address lists and local backups can never be committed by accident.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!engine.py
+!dashboard_template.html
+!chart.umd.min.js
+!xlsx.full.min.js
+!pptxgen.bundle.js
+!Run_Dashboards.bat
+!Send_Dashboard_Mail.bat
+!Send_Dashboard_Mail.ps1
+!Mail_Recipients.example.txt
+!Operation.csv
+!Service_ID_Mapping.csv
+!IN_Error_Mapping.csv
+!IVR_Lang_Profile_Report_Cat_Map.csv
